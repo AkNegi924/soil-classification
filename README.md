@@ -14,10 +14,10 @@ An explainable deep learning pipeline to classify soil images into 7 geological 
 - Red Soil
 - Yellow Soil
 
-## 📊 Dataset
+## Dataset
 Trained on the [Comprehensive Soil Classification Datasets](https://www.kaggle.com/datasets/ai4a-lab/comprehensive-soil-classification-datasets) on Kaggle.
 
-## 🚀 Quick Start
+## Quick Start
 
 1. **Install dependencies:**
    ```bash
