@@ -4,16 +4,6 @@ An explainable deep learning pipeline to classify soil images into 7 geological 
 
 <img width="1280" height="894" alt="ui" src="https://github.com/user-attachments/assets/28791ea1-7f38-4d06-a744-effe0095c91c" />
 
-
-## 🌱 Classified Soil Types
-- Alluvial Soil
-- Arid Soil
-- Black Soil
-- Laterite Soil
-- Mountain Soil
-- Red Soil
-- Yellow Soil
-
 ## Dataset
 Trained on the [Comprehensive Soil Classification Datasets](https://www.kaggle.com/datasets/ai4a-lab/comprehensive-soil-classification-datasets) on Kaggle.
 
