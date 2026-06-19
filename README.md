@@ -2,7 +2,8 @@
 
 An explainable deep learning pipeline to classify soil images into 7 geological types. Built with TensorFlow (EfficientNetB0) and Gradio, using LIME (Local Interpretable Model-agnostic Explanations) to highlight the key visual features behind each prediction.
 
-![Gradio UI Screenshot](screenshot.png)
+<img width="1280" height="894" alt="ui" src="https://github.com/user-attachments/assets/28791ea1-7f38-4d06-a744-effe0095c91c" />
+
 
 ## 🌱 Classified Soil Types
 - Alluvial Soil
